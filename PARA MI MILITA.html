@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Te amo - Página para mi Milita ❤️</title>
+  <style>
+    :root{--bg:#66336f;--card:#60245f;--accent:#8f367b;--text:#f8fafc}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#542451 0%, #6f3766 50%, #543e78 100%);font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    .card{width:min(920px,94vw);background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(0,0,0,0.06));border-radius:18px;padding:36px;box-shadow:0 10px 30px rgba(2,6,23,0.7);position:relative;overflow:hidden;border:1px solid rgba(255,255,255,0.04)}
+    header{display:flex;gap:16px;align-items:center}
+    .photo{width:110px;height:110px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#ffb3d1);display:flex;align-items:center;justify-content:center;font-weight:700;color:#111;font-size:32px;flex-shrink:0;box-shadow:0 8px 30px rgba(255,92,138,0.12)}
+    h1{margin:0;font-size:28px;color:var(--text)}
+    p.lead{margin:6px 0 0 0;color:rgba(248,250,252,0.85)}
+
+    .message{margin-top:22px;padding:22px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+    .big{font-size:44px;line-height:1.05;margin:0;color:var(--text);font-weight:700;text-shadow:0 6px 30px rgba(85,0,48,0.15)}
+    .sub{margin-top:8px;color:rgba(248,250,252,0.8);font-size:18px}
+
+    .controls{margin-top:18px;display:flex;gap:10px;align-items:center}
+    .btn{background:var(--accent);color:#111;padding:10px 16px;border-radius:999px;border:none;font-weight:700;cursor:pointer;box-shadow:0 8px 18px rgba(255,92,138,0.14)}
+    .ghost{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;cursor:pointer}
+
+    .footer{margin-top:18px;color:rgba(248,250,252,0.7);font-size:14px}
+
+    /* hearts */
+    .hearts{position:absolute;inset:0;pointer-events:none}
+    .heart{position:absolute;width:28px;height:28px;transform:translate(-50%,-50%) rotate(-45deg);}
+    .heart:before,.heart:after{content:'';position:absolute;width:28px;height:28px;border-radius:50%;background:var(--accent)}
+    .heart:before{top:-14px;left:0}
+    .heart:after{left:14px;top:0}
+
+    /* animations */
+    @keyframes floatUp{0%{transform:translateY(30vh) scale(0.6) rotate(-20deg);opacity:0}10%{opacity:1}100%{transform:translateY(-40vh) scale(1) rotate(20deg);opacity:0}}
+
+    /* small responsive */
+    @media (max-width:640px){.big{font-size:34px}.photo{width:88px;height:88px;font-size:26px}}
+
+    /* typewriter */
+    .typewriter{display:inline-block;overflow:hidden;vertical-align:bottom;white-space:nowrap}
+    .cursor{display:inline-block;width:2px;height:1.1em;background:var(--text);margin-left:6px;animation:blink 1s steps(2) infinite}
+    @keyframes blink{50%{opacity:0}}
+  </style>
+</head>
+<body>
+  <div class="card" id="card">
+    <div class="hearts" id="hearts"></div>
+    <header>
+     <img class="photo" id="photo" src="foto.jpg" alt="Mi amor">
+      <div>
+        <h1 id="title">Para mi princesa, <span id="partnerName">Milita</span></h1>
+        <p class="lead">Una pequeña página para recordarte lo mucho que te amo.</p>
+      </div>
+    </header>
+
+    <section class="message">
+      <p class="big"><span id="bigText">Te amo más que ayer pero menos que mañana.</span> <span class="cursor"></span></p>
+      <p class="sub" id="subText">Eres el amor de mi vida</p>
+
